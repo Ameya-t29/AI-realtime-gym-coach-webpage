@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0B0D0F" />
+  <title>Real-time AI GYM Trainer | Ameya Tamanekar</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <!-- NAVIGATION -->
+  <nav class="nav">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-mark">A</span>
+      AI GYM <span class="logo-accent">COACH.</span>
+    </a>
+
+    <div class="nav-links">
+      <a href="#visuals">Gallery</a>
+      <a href="#demo">Demo</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <a href="https://ai-realtime-gym-coach-v1.streamlit.app/" target="_blank" rel="noopener noreferrer"
+      class="nav-cta">Launch App ↗</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-glow"></div>
+
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="dot"></span>
+        AI-POWERED · REAL-TIME · GYM COACH
+      </div>
+
+      <h1 class="hero-title">
+        <span class="line-one">TRAIN SMARTER.</span>
+        <span class="line-two">MOVE <em>BETTER.</em></span>
+      </h1>
+
+      <p class="hero-sub">
+        Your form. Analyzed. Corrected. In milliseconds.<br />
+        Computer vision that watches every rep and tells you exactly what to fix.
+      </p>
+
+      <div class="hero-cta-row">
+        <a href="https://ai-realtime-gym-coach-v1.streamlit.app/" target="_blank" rel="noopener noreferrer"
+          class="btn-primary" id="cta-button">
+          <span>Try it live</span>
+          <span class="btn-arrow">↗</span>
+        </a>
+
+        <a href="#demo-video" class="btn-ghost">WATCH DEMO ↓</a>
+      </div>
+
+      <!-- METRICS -->
+      <div class="metrics-strip">
+        <div class="metric">
+          <span class="metric-val">100<span class="unit">ms</span></span>
+          <span class="metric-label">Avg Latency</span>
+        </div>
+
+        <div class="metric-divider"></div>
+
+        <div class="metric">
+          <span class="metric-val">5<span class="unit">+</span></span>
+          <span class="metric-label">Exercises</span>
+        </div>
+
+        <div class="metric-divider"></div>
+
+        <div class="metric">
+          <span class="metric-val">95<span class="unit">%</span></span>
+          <span class="metric-label">Form Accuracy</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-bottom-label">
+      <span>COMPUTER VISION</span>
+      <span class="bottom-line"></span>
+      <span>INTELLIGENT FITNESS</span>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="visuals" id="visuals">
+    <div class="section-header">
+      <div>
+        <span class="section-tag">// 01 — PROJECT SHOWCASE</span>
+        <h2 class="section-title">
+          Built for<br />
+          <em>real movement.</em>
+        </h2>
+      </div>
+
+      <p class="section-desc">
+        A closer look at real-time pose tracking, exercise monitoring
+        and intelligent workout feedback.
+      </p>
+    </div>
+
+    <div class="card-grid">
+
+      <div class="img-card card-tilt-left card-float-1">
+        <div class="card-inner">
+          <div class="card-img-wrap">
+            <img src="./IMGs/Screenshot 2026-12-20 140904.png" alt="Squat form analysis" loading="lazy"
+              onerror="this.parentElement.classList.add('img-placeholder')" />
+            <div class="card-scan-line"></div>
+          </div>
+          <div class="card-corner tl"></div>
+          <div class="card-corner tr"></div>
+          <div class="card-corner bl"></div>
+          <div class="card-corner br"></div>
+        </div>
+      </div>
+
+      <div class="img-card card-center card-float-2">
+        <div class="card-inner">
+          <div class="card-img-wrap">
+            <img src="./IMGs/Screenshot 2026-12-20 141353.png" alt="AI workout monitoring" loading="lazy"
+              onerror="this.parentElement.classList.add('img-placeholder')" />
+            <div class="card-scan-line"></div>
+          </div>
+          <div class="card-corner tl"></div>
+          <div class="card-corner tr"></div>
+          <div class="card-corner bl"></div>
+          <div class="card-corner br"></div>
+        </div>
+      </div>
+
+      <div class="img-card card-tilt-right card-float-3">
+        <div class="card-inner">
+          <div class="card-img-wrap">
+            <img src="./IMGs/Screenshot 2026-12-20 141431.png" alt="Exercise pose detection" loading="lazy"
+              onerror="this.parentElement.classList.add('img-placeholder')" />
+            <div class="card-scan-line"></div>
+          </div>
+          <div class="card-corner tl"></div>
+          <div class="card-corner tr"></div>
+          <div class="card-corner bl"></div>
+          <div class="card-corner br"></div>
+        </div>
+      </div>
+
+      <div class="img-card card-tilt-right card-float-4">
+        <div class="card-inner">
+          <div class="card-img-wrap">
+            <img src="./IMGs/Screenshot 2026-12-20 140922.png" alt="Workout repetition tracking" loading="lazy"
+              onerror="this.parentElement.classList.add('img-placeholder')" />
+            <div class="card-scan-line"></div>
+          </div>
+          <div class="card-corner tl"></div>
+          <div class="card-corner tr"></div>
+          <div class="card-corner bl"></div>
+          <div class="card-corner br"></div>
+        </div>
+      </div>
+
+      <div class="img-card card-center card-float-5">
+        <div class="card-inner">
+          <div class="card-img-wrap">
+            <img src="./IMGs/Screenshot 2026-12-20 140648.png" alt="AI fitness form analysis" loading="lazy"
+              onerror="this.parentElement.classList.add('img-placeholder')" />
+            <div class="card-scan-line"></div>
+          </div>
+          <div class="card-corner tl"></div>
+          <div class="card-corner tr"></div>
+          <div class="card-corner bl"></div>
+          <div class="card-corner br"></div>
+        </div>
+      </div>
+
+      <div class="img-card card-tilt-left card-float-6">
+        <div class="card-inner">
+          <div class="card-img-wrap">
+            <img src="./IMGs/Screenshot 2026-12-20 140743.png" alt="AI coach feedback" loading="lazy"
+              onerror="this.parentElement.classList.add('img-placeholder')" />
+            <div class="card-scan-line"></div>
+          </div>
+          <div class="card-corner tl"></div>
+          <div class="card-corner tr"></div>
+          <div class="card-corner bl"></div>
+          <div class="card-corner br"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- DEMO -->
+  <section class="demo" id="demo">
+    <div class="section-header demo-header">
+      <div>
+        <span class="section-tag">// 02 — LIVE EXPERIENCE</span>
+        <h2 class="section-title">
+          See intelligence<br />
+          <em>in action.</em>
+        </h2>
+      </div>
+
+      <p class="section-desc">
+        Watch the AI detect and correct form errors in real time.
+        No additional hardware required — just your phone or webcam.
+      </p>
+    </div>
+
+    <div class="video-wrapper" id="demo-video">
+      <div class="video-glow"></div>
+
+      <div class="video-container">
+        <div class="video-corner tl"></div>
+        <div class="video-corner tr"></div>
+        <div class="video-corner bl"></div>
+        <div class="video-corner br"></div>
+
+        <div class="video-status">
+          <span class="dot pulse-dot"></span>
+          PROJECT DEMONSTRATION
+        </div>
+
+        <video src="./videos/gym_final_vid.mp4" controls playsinline preload="metadata"
+          poster="./IMGs/Screenshot 2026-12-20 140904.png">
+          Your browser does not support HTML video.
+        </video>
+      </div>
+    </div>
+
+    <div class="feature-row">
+      <div class="feature">
+        <span class="feature-icon">◈</span>
+        <strong>Pose Detection</strong>
+        <span>Real-time body tracking</span>
+      </div>
+
+      <div class="feature">
+        <span class="feature-icon">◉</span>
+        <strong>Audio Feedback</strong>
+        <span>AI-powered coaching</span>
+      </div>
+
+      <div class="feature">
+        <span class="feature-icon">⌁</span>
+        <strong>Rep Counter</strong>
+        <span>Track every repetition</span>
+      </div>
+
+      <div class="feature">
+        <span class="feature-icon">↗</span>
+        <strong>Real-time</strong>
+        <span>Instant exercise insights</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <span class="section-tag">// 03 — LET'S CONNECT</span>
+
+      <h2 class="contact-title">
+        Built by a human.<br />
+        <em>Backed by data.</em>
+      </h2>
+
+      <p class="contact-desc">
+        Open to opportunities in machine learning, computer vision
+        and AI product development.
+      </p>
+
+      <div class="social-grid">
+
+        <a href="https://www.linkedin.com/in/ameya-tamanekar-75b815365/" target="_blank" rel="noopener noreferrer"
+          class="social-btn" aria-label="LinkedIn">
+          <span class="social-icon">in</span>
+          <span class="social-label">LinkedIn</span>
+          <span class="social-arrow">↗</span>
+        </a>
+
+        <a href="https://github.com/Ameya-t29" target="_blank" rel="noopener noreferrer" class="social-btn"
+          aria-label="GitHub">
+          <span class="social-icon">GH</span>
+          <span class="social-label">GitHub</span>
+          <span class="social-arrow">↗</span>
+        </a>
+
+        <a href="https://x.com/AmeyaTamanekar_" target="_blank" rel="noopener noreferrer" class="social-btn"
+          aria-label="X">
+          <span class="social-icon">𝕏</span>
+          <span class="social-label">Twitter / X</span>
+          <span class="social-arrow">↗</span>
+        </a>
+
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=ameyatamanekar@gmail.com" target="_blank"
+          rel="noopener noreferrer" class="social-btn" aria-label="Email">
+          <span class="social-icon">@</span>
+          <span class="social-label">Gmail</span>
+          <span class="social-arrow">↗</span>
+        </a>
+
+      </div>
+    </div>
+
+    <footer class="footer">
+      <span>© 2026 AI GYM Trainer — Built by Ameya Tamanekar</span>
+      <a href="#hero">BACK TO TOP ↑</a>
+    </footer>
+  </section>
+</body>
+
+</html>
